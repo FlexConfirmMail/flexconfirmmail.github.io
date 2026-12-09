@@ -83,9 +83,36 @@ FlexConfirmMailの開発元である `クリアコード <https://www.clear-code
 
 
 お問い合わせ
-==================
-FlexConfirmMailの製品紹介、デモ、導入に関するご相談、御見積をご希望の場合は、お問い合わせ窓口までお気軽にご連絡ください。評価版の貸出も行っております。
+================
+
+FlexConfirmMailの製品紹介、デモ、導入に関するご相談、御見積をご希望の場合は、お問い合わせ窓口までお気軽にご連絡ください。
+
+.. important::
+   まず試したい方は、評価版が最短です。最長3ヶ月・正式版との機能差異はありません。
+
+   下記のお問い合わせフォームの「種類」で **メールについて** をお選びいただき、内容欄に「評価版希望」とお書きください。
+
+
+.. raw:: html
+
+   <div class="fcm-cta">
+     <div class="fcm-cta-inner">
+       <div class="fcm-cta-text">
+         <p class="fcm-cta-title">お問い合わせ</p>
+         <p class="fcm-cta-note">評価版・お見積り・デモ・導入時期のご相談など、30分で概略をお答えします。</p>
+       </div>
+       <div class="fcm-cta-actions">
+         <a class="fcm-btn fcm-btn-primary" href="__FCM_CONTACT_FORM_URL__"
+            onclick="window.dataLayer&amp;&amp;dataLayer.push({event:'evaluate_click'});">評価版について問い合わせる</a>
+         <a class="fcm-btn fcm-btn-secondary" href="__FCM_DOC_DOWNLOAD_URL__"
+            onclick="window.dataLayer&amp;&amp;dataLayer.push({event:'doc_download_click'});">製品資料ダウンロード</a>
+         <a class="fcm-btn fcm-btn-link" href="/evaluation.html">評価版の詳細</a>
+       </div>
+     </div>
+   </div>
 
 * 製品資料ダウンロード: https://www.clear-code.com/downloads/flexconfirmmail-introduction.html
 * Webフォーム： https://www.clear-code.com/contact/
+* メール： info@clear-code.com（件名に「FlexConfirmMailについて」とご記載ください）
+
 
