@@ -103,7 +103,7 @@ FlexConfirmMailの製品紹介、デモ、導入に関するご相談、御見�
        </div>
        <div class="fcm-cta-actions">
          <a class="fcm-btn fcm-btn-primary" href="__FCM_CONTACT_FORM_URL__"
-            onclick="window.dataLayer&amp;&amp;dataLayer.push({event:'evaluate_click'});">評価版について問い合わせる</a>
+            onclick="window.dataLayer&amp;&amp;dataLayer.push({event:'contact_click'});">お問い合わせ</a>
          <a class="fcm-btn fcm-btn-secondary" href="__FCM_DOC_DOWNLOAD_URL__"
             onclick="window.dataLayer&amp;&amp;dataLayer.push({event:'doc_download_click'});">製品資料ダウンロード</a>
          <a class="fcm-btn fcm-btn-link" href="/evaluation.html">評価版の詳細</a>

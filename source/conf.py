@@ -67,7 +67,8 @@ language = 'ja'
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This pattern also affects html_static_path and html_extra_path.
-exclude_patterns = []
+# _includes/ は他ページに .. include:: で差し込む部品なので、単独ページにしない。
+exclude_patterns = ['_includes']
 
 
 # -- Options for HTML output -------------------------------------------------
