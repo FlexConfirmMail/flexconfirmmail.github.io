@@ -1,0 +1,7 @@
+<nav class="fcm-navbar-links" aria-label="メインメニュー">
+  {%- for target, label in fcm_nav_pages %}
+    {%- set page, sep, anchor = target.partition('#') %}
+    <a class="fcm-navbar-link{% if pagename == page %} is-active{% endif %}"
+       href="{{ pathto(page) }}{{ sep }}{{ anchor }}"{% if pagename == page %} aria-current="page"{% endif %}>{{ label }}</a>
+  {%- endfor %}
+</nav>
