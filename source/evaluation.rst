@@ -84,3 +84,9 @@ FlexConfirmMail for Outlookを、**お使いの実環境で3ヶ月間そのま�
    フォームから送信できない場合は ``info@clear-code.com`` まで、
    件名を「FlexConfirmMail評価版申込」としてご連絡ください。
 
+.. raw:: html
+
+   <hr class="fcm-divider">
+
+**まずは機能をざっと見たい方** は :doc:`feature` 、
+**価格とサポート内容を確認したい方** は :doc:`service` をご覧ください。
