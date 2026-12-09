@@ -5,8 +5,7 @@
        <div class="fcm-cta-text">
          <p class="fcm-cta-title">まず3ヶ月、実際のOutlookでお試しください</p>
          <p class="fcm-cta-note">
-           評価期間は<strong>最長3ヶ月</strong>・<strong>正式版との機能差異なし</strong>・
-           お問合せから<strong>3営業日以内</strong>にお渡し
+           評価期間は<strong>最長3ヶ月</strong>・正式版と同じ機能を使えます
          </p>
        </div>
        <div class="fcm-cta-actions">
