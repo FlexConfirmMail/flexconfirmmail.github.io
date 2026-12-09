@@ -34,6 +34,8 @@ author = 'ClearCode Inc.'
 #   製品専用の問い合わせフォームを用意した場合は、この1行を差し替えるだけで
 #   全ページのCTAが切り替わる。
 # ---------------------------------------------------------------------------
+from urllib.parse import quote
+
 _CLEARCODE_CONTACT = 'https://www.clear-code.com/contact/'
 
 CONTACT_FORM_URL = _CLEARCODE_CONTACT + '?subject=' + quote('FlexConfirmMailについて')
@@ -140,7 +142,7 @@ def html_extra_page_context(app, pagename, templatename, context, doctree):
 
 
 def replace_urls(app, exception):
-        import os
+    import os
 
     if exception is not None:
         return
