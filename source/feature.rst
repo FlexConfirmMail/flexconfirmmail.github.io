@@ -39,6 +39,63 @@ FlexConfirmMail for Outlookは、メール送信時に起動します。確認�
      - 会議の招待状を送信する際の宛先確認も可能です。
      - 
 
+.. _feature-webserver:
+
+一般的なOfficeアドインと違う点
+=================================
+
+FlexConfirmMail for Outlookは、外部のWebサーバーを必要としません。
+
+一般的なOffice アドインは、外部に立てたWebサーバーからアドインを読み込みます。
+FlexConfirmMail for Outlook はクライアントにWebサーバー相当の機能もインストールするため、外部のWebサーバーへのアクセスが発生しません。
+
+* **Webサーバーの運用が不要** — Webサーバーがダウンするとメールが送信できない、というリスクがありません
+* **外部アクセスによるネットワークへの負荷を軽減** — プロキシや通信許可の設定を見直す必要がありません
+
+社内ポリシーで外部ドメインへの通信を許可できない環境、可用性要件が高い環境でもご導入いただけます。
+
+
+.. _feature-vs-gateway:
+
+ゲートウェイ型製品との違い
+------------------------------
+
+多くの誤送信防止製品は、メールを外部の専用サーバー経由で送信する方式です。FlexConfirmMailはOutlookにアドインとして入るため、メールが社外を経由しません。
+
+.. list-table::
+   :widths: 22 39 39
+   :header-rows: 1
+
+   * - 項目
+     - ゲートウェイ型（他社製品の典型）
+     - FlexConfirmMail for Outlook
+   * - **メールの経路**
+     - 送信メールがベンダーのサーバーを通過する
+     - **現在の経路のまま。メールは社外に出ない**
+   * - **送信ルートの設定変更**
+     - 必要（SMTPリレーの追加など）
+     - 不要
+   * - **DNSレコードの変更**
+     - SPFレコードへの追加が必須
+     - 不要
+   * - **ファイアウォールの開放**
+     - 専用ポートへの outbound を許可する必要がある製品がある
+     - 不要（既存の送信設定のまま）
+   * - **サービス停止時の影響**
+     - ベンダー側障害でメールが送れなくなる可能性がある
+     - アドイン自体はクライアント側で動作
+   * - **上長承認・脱PPAP**
+     - 対応製品がある
+     - **非対応**
+   * - **対応メーラー**
+     - Outlook以外（Gmail、Thunderbird、Apple Mail等）に対応する製品がある
+     - Outlook（新しいOutlook／クラシック2024以降／Outlook on the web）と Thunderbird
+
+.. tip::
+   どちらが優れているかの話ではありません。要件にあわせて決める話です。
+
+
+
 動作環境
 ==================
 
@@ -68,3 +125,12 @@ Mozilla Thunderbird向けの誤送信防止アドオンFlexConfirmMailは、Thun
 
 * 企業利用向け安定板　FlexConfirmMail Stable: https://services.addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail-stable/
 * 一般向け最新版　FlexConfirmMail: https://addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail/
+
+
+.. raw:: html
+
+   <hr class="fcm-divider">
+
+実際の動作は、最長3ヶ月の評価版でご自身のOutlookでお試しいただけます。
+
+.. include:: _includes/cta.rst
