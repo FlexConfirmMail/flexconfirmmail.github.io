@@ -1,0 +1,17 @@
+{% extends "pydata_sphinx_theme/layout.html" %}
+
+{# ---- 検索結果・SNS共有用にディスクリプションを出力 ---------------------- #}
+{% block extrahead %}
+  {{ super() }}
+  {% if page_description %}
+    <meta name="description" content="{{ page_description }}">
+    <meta property="og:description" content="{{ page_description }}">
+  {% endif %}
+  <meta property="og:title" content="{{ title|striptags|e }} &#8212; {{ docstitle|striptags|e }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FlexConfirmMail">
+  {% if og_url %}
+    <meta property="og:url" content="{{ og_url }}">
+  {% endif %}
+  <meta name="twitter:card" content="summary_large_image">
+{% endblock %}
