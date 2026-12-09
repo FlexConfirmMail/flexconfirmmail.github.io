@@ -113,7 +113,6 @@ _PAGE_DESCRIPTIONS = {
 }
 _NAV_PAGES = [
     ('feature',               '機能'),
-    ('feature#feature-scope', 'できること・できないこと'),
     ('service',               '価格・サブスクリプション'),
     ('evaluation',            '評価版'),
 ]
