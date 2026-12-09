@@ -46,7 +46,7 @@ FlexConfirmMail for Outlookは、メール送信時に起動します。確認�
 
 FlexConfirmMail for Outlookは、外部のWebサーバーを必要としません。
 
-一般的なOffice アドインは、外部に立てたWebサーバーからアドインを読み込みます。
+一般的なOffice アドインは、提供元が用意したWebサーバーからアドインを読み込みます。
 FlexConfirmMail for Outlook はクライアントにWebサーバー相当の機能もインストールするため、外部のWebサーバーへのアクセスが発生しません。
 
 * **外部のWebサーバー障害の影響を受けない** — 外部のWebサーバーのダウンでアドインが読み込めず、メールを送信できなくなる、というリスクがありません
