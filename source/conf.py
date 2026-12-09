@@ -176,6 +176,7 @@ def setup(app):
 html_sidebars = {
     'feature': [],
     'service': [],
+    'evaluation': [],
 }
 
 html_theme_options = {
