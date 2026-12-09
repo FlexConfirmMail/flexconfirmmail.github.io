@@ -91,9 +91,6 @@ FlexConfirmMail for Outlook はクライアントにWebサーバー相当の機�
      - Outlook以外（Gmail、Thunderbird、Apple Mail等）に対応する製品がある
      - Outlook（新しいOutlook／クラシック2024以降／Outlook on the web）と Thunderbird
 
-.. tip::
-   どちらが優れているかの話ではありません。要件にあわせて決める話です。
-
 
 
 動作環境
