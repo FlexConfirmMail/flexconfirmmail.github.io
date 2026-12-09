@@ -67,7 +67,7 @@ FlexConfirmMail for Outlookを、**お使いの実環境で3ヶ月間そのま�
        <div class="fcm-cta-text">
          <p class="fcm-cta-title">評価版のお申込み</p>
          <p class="fcm-cta-note">
-           お問い合わせ内容欄に「評価版希望」とだけお書き添えください。<br>
+           お問い合わせフォームの「種類」で メールについて をお選びいただき、内容欄に「評価版希望」とお書きください。<br>
            担当者より、評価の進め方とあわせて折り返しご連絡いたします。
          </p>
        </div>
