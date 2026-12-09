@@ -32,7 +32,7 @@ FlexConfirmMail for Outlookを、**お使いの実環境で3ヶ月間そのま�
      - Windows 10 / 11 ＋ Microsoft 365 または Exchange Online
 
 .. note::
-   macOS版は現在開発中です（対応予定）。評価のみ先行して行いたい場合は、
+   macOS版は現在開発中です（対応予定）。macOSでのご利用をお考えで、開発中のmacOS版の先行評価をご希望の場合は、
    お申込み時にその旨をお知らせください。
 
 
