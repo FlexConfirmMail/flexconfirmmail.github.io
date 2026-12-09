@@ -37,7 +37,7 @@
            添付ファイルの暗号化・パスワード付きZIP・脱PPAP・上長承認は
            本製品の機能ではありません。送信前チェックに特化した製品のため、
            ご検討の要件に含まれる場合は事前にお知らせください。
-           <a href="/feature.html#feature-vs-gateway">ゲートウェイ型製品との違い</a>
+           <a href="feature.html#feature-vs-gateway">ゲートウェイ型製品との違い</a>
          </p>
        </div>
      </div>

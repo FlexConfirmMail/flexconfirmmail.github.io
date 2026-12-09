@@ -34,8 +34,8 @@ FlexConfirmMail for Outlook
 トピックス
 ==========
 
-* 2026-04-09 `FlexConfirmMail for Outlook v2.0.0.0をリリース </archives/topics-20260409.html>`_
-* 2025-09-29 `FlexConfirmMail for Outlook v1.1.0.0をリリース </archives/topics-20250929.html>`_
+* 2026-04-09 :doc:`FlexConfirmMail for Outlook v2.0.0.0をリリース </archives/topics-20260409>`
+* 2025-09-29 :doc:`FlexConfirmMail for Outlook v1.1.0.0をリリース </archives/topics-20250929>`
 
 .. dropdown:: 詳細を見る
 

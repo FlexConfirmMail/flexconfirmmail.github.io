@@ -13,7 +13,7 @@
             onclick="window.dataLayer&amp;&amp;dataLayer.push({event:'evaluate_click'});">評価版について問い合わせる</a>
          <a class="fcm-btn fcm-btn-secondary" href="__FCM_DOC_DOWNLOAD_URL__"
             onclick="window.dataLayer&amp;&amp;dataLayer.push({event:'doc_download_click'});">製品資料をダウンロード</a>
-         <a class="fcm-btn fcm-btn-link" href="/evaluation.html">評価版の詳細</a>
+         <a class="fcm-btn fcm-btn-link" href="evaluation.html">評価版の詳細</a>
        </div>
      </div>
    </div>

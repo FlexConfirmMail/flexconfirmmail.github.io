@@ -106,7 +106,7 @@ FlexConfirmMailの製品紹介、デモ、導入に関するご相談、御見�
             onclick="window.dataLayer&amp;&amp;dataLayer.push({event:'contact_click'});">お問い合わせ</a>
          <a class="fcm-btn fcm-btn-secondary" href="__FCM_DOC_DOWNLOAD_URL__"
             onclick="window.dataLayer&amp;&amp;dataLayer.push({event:'doc_download_click'});">製品資料ダウンロード</a>
-         <a class="fcm-btn fcm-btn-link" href="/evaluation.html">評価版の詳細</a>
+         <a class="fcm-btn fcm-btn-link" href="evaluation.html">評価版の詳細</a>
        </div>
      </div>
    </div>
