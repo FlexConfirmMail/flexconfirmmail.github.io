@@ -21,6 +21,29 @@ project = 'FlexConfirmMail'
 copyright = '2022, ClearCode Inc.'
 author = 'ClearCode Inc.'
 
+
+# ---------------------------------------------------------------------------
+# 問い合わせ導線のURL（この1箇所だけ書き換えれば全ページに反映される）
+#
+#   CONTACT_FORM_URL  ... お問い合わせフォームのURL
+#   DOC_DOWNLOAD_URL  ... 製品資料ダウンロードのURL
+#
+# ★ 評価版は専用フォームを作らず、ここ（お問い合わせ）経由で申し込む運用。
+#   初期値は ClearCode の汎用問い合わせ先。件名をプリフィルしておくことで、
+#   「何のための問い合わせか」が受付側で自動判別できるようにする。
+#   製品専用の問い合わせフォームを用意した場合は、この1行を差し替えるだけで
+#   全ページのCTAが切り替わる。
+# ---------------------------------------------------------------------------
+from urllib.parse import quote
+
+_CLEARCODE_CONTACT = 'https://www.clear-code.com/contact/'
+
+CONTACT_FORM_URL = _CLEARCODE_CONTACT + '?subject=' + quote('FlexConfirmMailについて')
+
+# 製品資料ダウンロード（ClearCode側の資料DLページ）
+DOC_DOWNLOAD_URL = 'https://www.clear-code.com/downloads/flexconfirmmail-introduction.html'
+
+
 # -- General configuration ---------------------------------------------------
 
 # Add any Sphinx extension module names here, as strings. They can be
@@ -44,7 +67,8 @@ language = 'ja'
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This pattern also affects html_static_path and html_extra_path.
-exclude_patterns = []
+# _includes/ は他ページに .. include:: で差し込む部品なので、単独ページにしない。
+exclude_patterns = ['_includes']
 
 
 # -- Options for HTML output -------------------------------------------------
@@ -66,12 +90,98 @@ html_extra_path = [
     'ms72214890.txt'
 ]
 
+# ---------------------------------------------------------------------------
+# 検索結果・SNS共有用のディスクリプション（ページ単位）
+# Sphinx本体は meta description を出力しないため、html_extra_page_context で
+# テンプレート変数 page_description に載せ、layout.html で <meta> に展開する。
+# ---------------------------------------------------------------------------
+_PAGE_DESCRIPTIONS = {
+    'index': (
+        'FlexConfirmMail for OutlookはOutlook向けのメール誤送信対策ツールです。'
+        '宛先・添付・件名・本文を送信前にチェックし、確認画面を通過したメールだけを送信できます。'
+        '最長3ヶ月の評価版をご用意しています。'),
+    'feature': (
+        'FlexConfirmMail for Outlookの機能と動作環境。宛先チェック、BCCへの変換、'
+        '添付ファイルチェック、送信前カウントダウン、設定の集中管理に対応。'),
+    'service': (
+        'FlexConfirmMail for Outlookサブスクリプションサービス。'
+        '署名済みインストーラー、製品マニュアル、テクニカルサポートを年間契約で提供します。'
+        '100名まで年額160,000円、期間按分も可能です。'),
+    'evaluation': (
+        'FlexConfirmMail for Outlook評価版のご案内。評価期間は最長3ヶ月。'),
+    'case-studies': (
+        'FlexConfirmMailの導入事例。10,000名以上の全社展開から、'
+        '学校法人・研究機関・セキュリティ企業までの導入実績をご紹介します。'),
+    'privacy_policy': 'FlexConfirmMailのプライバシーポリシー。',
+}
+_NAV_PAGES = [
+    ('feature',               '機能'),
+    ('service',               '価格・サブスクリプション'),
+    ('evaluation',            '評価版'),
+]
+
+html_context = {
+    "github_user": "FlexConfirmMail",
+    "github_repo": "flexconfirmmail.github.io",
+    "github_version": "main",
+    "doc_path": "source",
+    # テンプレートから参照できるようにしておく（layout.html / CTAブロック用）
+    "contact_form_url": CONTACT_FORM_URL,
+    "doc_download_url": DOC_DOWNLOAD_URL,
+    # navbar-links.html が読むメニュー定義
+    "fcm_nav_pages": _NAV_PAGES,
+}
+
+
+def html_extra_page_context(app, pagename, templatename, context, doctree):
+    """ページ別の meta description / OGP をテンプレートコンテキストに設定する。"""
+    key = (pagename or '').split('/')[-1]
+    desc = _PAGE_DESCRIPTIONS.get(key) or _PAGE_DESCRIPTIONS['index']
+    context['page_description'] = desc
+    context['og_url'] = context.get('docstitle') and \
+        (app.config.html_baseurl + (pagename or 'index') + '.html')
+
+
+def replace_urls(app, exception):
+    import os
+
+    if exception is not None:
+        return
+
+    outdir = app.outdir
+    replacements = {
+        '__FCM_CONTACT_FORM_URL__': CONTACT_FORM_URL,
+        '__FCM_DOC_DOWNLOAD_URL__': DOC_DOWNLOAD_URL,
+    }
+    for root, _dirs, files in os.walk(outdir):
+        for name in files:
+            if not name.endswith('.html'):
+                continue
+            path = os.path.join(root, name)
+            with open(path, encoding='utf-8') as f:
+                html = f.read()
+            original = html
+            for key, value in replacements.items():
+                html = html.replace(key, value)
+            if html != original:
+                with open(path, 'w', encoding='utf-8') as f:
+                    f.write(html)
+
+
+def setup(app):
+    app.connect('html-page-context', html_extra_page_context)
+    app.connect('build-finished', replace_urls)
+
+
 html_sidebars = {
     'feature': [],
     'service': [],
+    'evaluation': [],
 }
 
 html_theme_options = {
+    "navbar_end": ["navbar-icon-links"],
+    "navbar_center": ["navbar-links"],
     "icon_links": [
         {
             "name": "GitHub",
@@ -93,13 +203,6 @@ html_theme_options = {
    "footer_start": ["footer-links"],
 }
 
-
-html_context = {
-    "github_user": "FlexConfirmMail",
-    "github_repo": "flexconfirmmail.github.io",
-    "github_version": "main",
-    "doc_path": "source"
-}
 
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,

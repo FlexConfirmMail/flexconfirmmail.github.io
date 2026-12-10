@@ -2,6 +2,18 @@
 
 {% block extrahead %}
 {{ super() }}
+{# ---- 検索結果・SNS共有用にディスクリプションを出力 ---------------------- #}
+{% if page_description %}
+<meta name="description" content="{{ page_description|e }}">
+<meta property="og:description" content="{{ page_description|e }}">
+{% endif %}
+<meta property="og:title" content="{{ title|striptags|e }} &#8212; {{ docstitle|striptags|e }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FlexConfirmMail">
+{% if og_url %}
+<meta property="og:url" content="{{ og_url }}">
+{% endif %}
+<meta name="twitter:card" content="summary_large_image">
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7EP88Q2KZ1"></script>
 <script>

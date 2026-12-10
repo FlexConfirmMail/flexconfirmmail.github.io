@@ -6,11 +6,23 @@ FlexConfirmMail for Outlook
 企業における誤送信の事例をもとに、送信前のチェック機能を強化し、誤送信防止策を進化させてきました。
 メール運用において大きな課題となる送信ミスの問題の解決に近づけます。
 
+.. include:: _includes/cta.rst
 
 このページは、Outlook向けの情報です。
 2014年から提供されているThunderbird向けの情報は `FlexConfirmMail :: Thunderbird向けアドオン <https://addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail/>`_ を参照してください。
 
 .. image:: _static/top.png
+
+
+.. _top-results:
+
+.. _top-document:
+
+製品概要資料
+================
+
+.. include:: _includes/document.rst
+
 
 紹介動画
 --------
@@ -22,8 +34,8 @@ FlexConfirmMail for Outlook
 トピックス
 ==========
 
-* 2026-04-09 `FlexConfirmMail for Outlook v2.0.0.0をリリース </archives/topics-20260409.html>`_
-* 2025-09-29 `FlexConfirmMail for Outlook v1.1.0.0をリリース </archives/topics-20250929.html>`_
+* 2026-04-09 :doc:`FlexConfirmMail for Outlook v2.0.0.0をリリース </archives/topics-20260409>`
+* 2025-09-29 :doc:`FlexConfirmMail for Outlook v1.1.0.0をリリース </archives/topics-20250929>`
 
 .. dropdown:: 詳細を見る
 
@@ -49,17 +61,25 @@ FlexConfirmMail for Outlook
 .. list-table::
    :class: table-of-contents
 
-   * - :any:`service`
+   * - :doc:`evaluation`
 
-       法人向けのFlexConfirmMail for Outlookサブスクリプションサービスを紹介しています。
-       
+        **最長3ヶ月・機能制限なしの評価版** のお申込みはこちらです。
 
-     - :any:`feature`
+     - :doc:`service`
 
-       FlexConfirmMail for Outlookの機能概要をまとめました
+        法人向けのFlexConfirmMail for Outlookサブスクリプションサービスを紹介しています。
+
+   * - :doc:`feature`
+
+        FlexConfirmMail for Outlookの機能概要をまとめました
+
+     -
+
 
 .. toctree::
    :hidden:
 
    feature.rst
    service.rst
+   evaluation.rst
+
