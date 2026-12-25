@@ -34,7 +34,7 @@ FlexConfirmMail for Outlookは、メール送信時に起動します。確認�
           :width: 95%
    * - 添付ファイルチェック
      - 送信前の添付ファイルについて、特定の拡張子や文字列を含むファイルに対しての警告表示が可能です。
-     - .. figure:: _static/attachement-check.png
+     - .. figure:: _static/attachment-check.png
           :width: 95%
    * - 件名、本文チェック
      - | 送信前に件名と本文の確認が可能です。
