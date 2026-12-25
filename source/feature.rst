@@ -43,7 +43,7 @@ FlexConfirmMail for Outlookは、メール送信時に起動します。確認�
           :width: 95%
    * - メール送信前カウントダウン
      - 送信ボタンを押してからあらかじめ設定した時間カウントダウン画面を表示し、カウントダウン後に実際に送信されます。
-     - .. figure:: _static/CountDialog.png
+     - .. figure:: _static/countdown.png
           :width: 95%
    * - 会議通知連携
      - 会議の招待状を送信する際の宛先確認も可能です。
