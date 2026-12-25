@@ -74,14 +74,15 @@ FlexConfirmMail for Outlookは、メール送信時に起動します。確認�
 .. _versions:
 FlexConfirmMail のバージョンについて
 ========================================
-FlexConfirmMailは、利用しているメールクライアントに合わせてバージョンを用意しています。どちらも送信前に確認ダイアログを表示し、宛先・添付ファイル・件名・本文をチェックするという基本の考え方は共通です。一方で、**版によってできることが異なる点**があります。特に「送信そのものを止めることができるか」については差があるため、このページを読み進める前に位置づけをご確認ください。
-2014年の提供開始以来、FlexConfirmMailは**数万のユーザー**にご利用いただいています。
+
+このページの説明は**新しいOutlook** と **クラシックOutlook（バージョン2024以降）** 対応のFlexConfirmMail for Outlookの内容です。
+FlexConfirmMailは、利用しているメールクライアントに合わせてバージョンを用意しています。すべて送信前に確認ダイアログを表示し、宛先・添付ファイル・件名・本文をチェックするという基本の考え方は共通です。
+利用環境に合わせたバージョンのご提案が可能ですので気になる方はお気軽にお問合せ下さい。
 
 .. _version-outlook:
 FlexConfirmMail for Outlook (VSTO版）
 --------------------------------
-このページの説明は**新しいOutlook** と **クラシックOutlook（バージョン2024以降）** 対応のFlexConfirmMail for Outlookの内容です。Microsoft 365 / Exchange Online 環境の Outlook でご利用いただけます。
-一方で、Windows上の従来版Outlook（VSTO / COMアドイン対応版）で動作するバージョンもございますのでご希望の場合はお気軽にお問合せください。
+Windows上の従来版Outlook（VSTO / COMアドイン対応版）で動作するバージョンもご用意がございます。
 
 
 .. _version-thunderbird:
