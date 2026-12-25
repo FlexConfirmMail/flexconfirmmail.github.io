@@ -8,8 +8,8 @@ FlexConfirmMail for Outlook
 
 .. include:: _includes/cta.rst
 
-このページは、Outlook向けの情報です。
-2014年から提供されているThunderbird向けの情報は `FlexConfirmMail :: Thunderbird向けアドオン <https://addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail/>`_ を参照してください。
+このページは、 **新しいOutlook** と **クラシックOutlook（バージョン2024以降）** 対応の情報です。
+Windows上の従来版Outlook（VSTO / COMアドイン対応版）でのご利用をご希望の方はお気軽にお問合せ下さい。
 
 .. image:: _static/top.png
 
