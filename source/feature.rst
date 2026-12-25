@@ -76,14 +76,14 @@ FlexConfirmMail のバージョンについて
 ========================================
 
 このページの説明は**新しいOutlook** と **クラシックOutlook（バージョン2024以降）** 対応のFlexConfirmMail for Outlookの内容です。
-FlexConfirmMailは、利用しているメールクライアントに合わせてバージョンを用意しています。すべて送信前に確認ダイアログを表示し、宛先・添付ファイル・件名・本文をチェックするという基本の考え方は共通です。
+FlexConfirmMailは、利用しているメールクライアントに合わせてバージョンを用意しています。すべて送信前に確認ダイアログを表示し、チェックするという基本の考え方は共通です。
 利用環境に合わせたバージョンのご提案が可能ですので気になる方はお気軽にお問合せ下さい。
 
 .. _version-outlook:
 FlexConfirmMail for Outlook (VSTO版）
 --------------------------------
 Windows上の従来版Outlook（VSTO / COMアドイン対応版）で動作するバージョンもご用意がございます。
-
+利用できる機能は一部異なります。
 
 .. _version-thunderbird:
 FlexConfirmMail for Thunderbird
