@@ -91,6 +91,7 @@ FlexConfirmMail for Thunderbird
 --------------------------------------
 Thunderbird向けの版で、**2014年の提供開始以来の一番古い版であると同時に、最も実績のある版です。** **無償でダウンロードしてそのまま利用できます。** 現在も継続的に更新されています。
 配布は Thunderbird Add-on サイトから行っています。用途に合わせて2種類から選べます。
+
 * **企業利用向け安定板**　FlexConfirmMail Stable: https://services.addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail-stable/
 * **一般向け最新版**　FlexConfirmMail: https://addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail/
 
