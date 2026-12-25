@@ -118,11 +118,27 @@ FlexConfirmMail for Outlookは、アドインを配信するWebサーバーも�
      - メールサーバーは以下のいずれかであること
         * Microsoft 365
         * Exchange Online
+        
+.. _versions:
+FlexConfirmMail のバージョンについて
+========================================
+FlexConfirmMailは、利用しているメールクライアントに合わせてバージョンを用意しています。どちらも送信前に確認ダイアログを表示し、宛先・添付ファイル・件名・本文をチェックするという基本の考え方は共通です。一方で、**版によってできることが異なる点**があります。特に「送信そのものを止めることができるか」については差があるため、このページを読み進める前に位置づけをご確認ください。
+2014年の提供開始以来、FlexConfirmMailは**数万のユーザー**にご利用いただいています。
 
-Mozilla Thunderbird向けの誤送信防止アドオンFlexConfirmMailは、Thunderbird Add-onサイトからダウンロードして利用可能です。
+.. _version-outlook:
+FlexConfirmMail for Outlook (VSTO版）
+--------------------------------
+このページの説明は**新しいOutlook** と **クラシックOutlook（バージョン2024以降）** 対応のFlexConfirmMail for Outlookの内容です。Microsoft 365 / Exchange Online 環境の Outlook でご利用いただけます。
+一方で、Windows上の従来版Outlook（VSTO / COMアドイン対応版）で動作するバージョンもございますのでご希望の場合はお気軽にお問合せください。
 
-* 企業利用向け安定板　FlexConfirmMail Stable: https://services.addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail-stable/
-* 一般向け最新版　FlexConfirmMail: https://addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail/
+
+.. _version-thunderbird:
+FlexConfirmMail for Thunderbird
+--------------------------------------
+Thunderbird向けの版で、**2014年の提供開始以来の一番古い版であると同時に、最も実績のある版です。** **無償でダウンロードしてそのまま利用できます。** 現在も継続的に更新されています。
+配布は Thunderbird Add-on サイトから行っています。用途に合わせて2種類から選べます。
+* **企業利用向け安定板**　FlexConfirmMail Stable: https://services.addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail-stable/
+* **一般向け最新版**　FlexConfirmMail: https://addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail/
 
 
 .. raw:: html
