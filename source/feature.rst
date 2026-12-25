@@ -26,7 +26,7 @@ FlexConfirmMail for Outlookは、メール送信時に起動します。確認�
        * 特定の文字列がメールアドレスが含まれる場合の警告表示
        * To/CCに一定数以上のドメインが含まれている場合の警告
        * To/CCに一定数以上のアドレスが含まれている場合にBCCへの変換
-     - .. figure:: _static/MainDialog.png
+     - .. figure:: _static/address-check.png
           :width: 95%
    * - BCCへの変換
      - To、Ccが一定数以上の場合に、BCCへの変換を促すことができます。宛先の数の閾値は設定可能です。
