@@ -73,6 +73,7 @@ FlexConfirmMail for Outlookは、メール送信時に起動します。確認�
         * Exchange Online
         
 .. _versions:
+
 FlexConfirmMail のバージョンについて
 ========================================
 
@@ -81,12 +82,14 @@ FlexConfirmMailは、利用しているメールクライアントに合わせ�
 利用環境に合わせたバージョンのご提案が可能ですので気になる方はお気軽にお問合せ下さい。
 
 .. _version-outlook:
+
 FlexConfirmMail for Outlook (VSTO版）
---------------------------------
+--------------------------------------
 Windows上のクラシックOutlookでのみ動作するVSTO版（COMアドイン版）のアドインもご用意がございます。
 利用できる機能は一部異なりますが、メールサーバーの制限はなく、Microsoft 365、Exchange Online以外でのメールサーバーでもご利用いただけます。
 
 .. _version-thunderbird:
+
 FlexConfirmMail for Thunderbird
 --------------------------------------
 Thunderbird向けの版で、**2014年の提供開始以来の一番古い版であると同時に、最も実績のある版です。** **無償でダウンロードしてそのまま利用できます。** 現在も継続的に更新されています。
