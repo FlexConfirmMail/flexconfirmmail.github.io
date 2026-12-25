@@ -83,7 +83,7 @@ FlexConfirmMailは、利用しているメールクライアントに合わせ�
 .. _version-outlook:
 FlexConfirmMail for Outlook (VSTO版）
 --------------------------------
-Windows上の従来版Outlook（VSTO / COMアドイン対応版）で動作するバージョンもご用意がございます。
+Windows上のクラシックOutlookでのみ動作するVSTO版（COMアドイン版）のアドインもご用意がございます。
 利用できる機能は一部異なります。
 
 .. _version-thunderbird:
