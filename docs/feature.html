@@ -372,12 +372,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <nav class="contents local" id="id1">
 <ul class="simple">
 <li><p><a class="reference internal" href="#id2" id="id5">機能紹介</a></p></li>
-<li><p><a class="reference internal" href="#office" id="id6">一般的なOfficeアドインと違う点</a></p>
+<li><p><a class="reference internal" href="#id3" id="id6">動作環境</a></p></li>
+<li><p><a class="reference internal" href="#versions" id="id7">FlexConfirmMail の種類について</a></p>
 <ul>
-<li><p><a class="reference internal" href="#feature-vs-gateway" id="id7">ゲートウェイ型製品との違い</a></p></li>
+<li><p><a class="reference internal" href="#flexconfirmmail-for-outlook-vsto" id="id8">FlexConfirmMail for Outlook (VSTO版）</a></p></li>
+<li><p><a class="reference internal" href="#flexconfirmmail-for-thunderbird" id="id9">FlexConfirmMail for Thunderbird</a></p></li>
 </ul>
 </li>
-<li><p><a class="reference internal" href="#id4" id="id8">動作環境</a></p></li>
 </ul>
 </nav>
 <section id="id2">
@@ -392,20 +393,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </colgroup>
 <tbody>
 <tr class="row-odd"><td><p>宛先確認</p></td>
-<td><p>To、Cc、Bccにある宛先の送信前チェックをするため、メールの送信時に右図（クリックで拡大）のような確認ダイアログが表示されるようになります。組織内として扱うドメインや、特に注意の必要なドメインを設定可能です。</p></td>
+<td><p>To、Cc、Bccにある宛先の送信前チェックをするため、メールの送信時に右図（クリックで拡大）のような確認ダイアログが表示されるようになります。確認項目は任意で設定できます。</p>
+<ul class="simple">
+<li><p>組織内として扱うドメイン、メールアドレス指定</p></li>
+<li><p>特に注意が必要な外部ドメイン、メールアドレスが含まれる場合の警告表示/送信禁止</p></li>
+<li><p>返信時に今まで含まれていないドメインのメールアドレスが追加された場合の警告表示</p></li>
+<li><p>特定の文字列がメールアドレスが含まれる場合の警告表示</p></li>
+</ul>
+</td>
 <td><figure class="align-default">
-<a class="reference internal image-reference" href="_images/MainDialog.png"><img alt="_images/MainDialog.png" src="_images/MainDialog.png" style="width: 95%;" />
+<a class="reference internal image-reference" href="_images/address-check.png"><img alt="_images/address-check.png" src="_images/address-check.png" style="width: 95%;" />
 </a>
 </figure>
 </td>
 </tr>
 <tr class="row-even"><td><p>BCCへの変換</p></td>
 <td><p>To、Ccが一定数以上の場合に、BCCへの変換を促すことができます。宛先の数の閾値は設定可能です。</p></td>
-<td></td>
+<td><figure class="align-default">
+<a class="reference internal image-reference" href="_images/bcc-check.png"><img alt="_images/bcc-check.png" src="_images/bcc-check.png" style="width: 95%;" />
+</a>
+</figure>
+</td>
 </tr>
 <tr class="row-odd"><td><p>添付ファイルチェック</p></td>
 <td><p>送信前の添付ファイルについて、特定の拡張子や文字列を含むファイルに対しての警告表示が可能です。</p></td>
-<td></td>
+<td><figure class="align-default">
+<a class="reference internal image-reference" href="_images/attachment-check.png"><img alt="_images/attachment-check.png" src="_images/attachment-check.png" style="width: 95%;" />
+</a>
+</figure>
+</td>
 </tr>
 <tr class="row-even"><td><p>件名、本文チェック</p></td>
 <td><div class="line-block">
@@ -413,12 +429,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="line">特定の文字列を含む本文に対しての警告表示が可能です。</div>
 </div>
 </td>
-<td></td>
+<td><figure class="align-default">
+<a class="reference internal image-reference" href="_images/title-check.png"><img alt="_images/title-check.png" src="_images/title-check.png" style="width: 95%;" />
+</a>
+</figure>
+</td>
 </tr>
 <tr class="row-odd"><td><p>メール送信前カウントダウン</p></td>
 <td><p>送信ボタンを押してからあらかじめ設定した時間カウントダウン画面を表示し、カウントダウン後に実際に送信されます。</p></td>
 <td><figure class="align-default">
-<a class="reference internal image-reference" href="_images/CountDialog.png"><img alt="_images/CountDialog.png" src="_images/CountDialog.png" style="width: 95%;" />
+<a class="reference internal image-reference" href="_images/countdown.png"><img alt="_images/countdown.png" src="_images/countdown.png" style="width: 95%;" />
 </a>
 </figure>
 </td>
@@ -431,68 +451,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </table>
 </div>
 </section>
-<section id="office">
-<span id="feature-webserver"></span><h2>一般的なOfficeアドインと違う点<a class="headerlink" href="#office" title="Link to this heading">#</a></h2>
-<p>FlexConfirmMail for Outlookは、外部のWebサーバーを必要としません。</p>
-<p>一般的なOffice アドインは、提供元が用意したWebサーバーからアドインを読み込みます。
-FlexConfirmMail for Outlookは、アドインを配信するWebサーバーも各PCにインストールするため、アドインの読み込みで外部のWebサーバーにアクセスすることはありません。
-このWebサーバーはそのPCの中からのみ接続でき、外部には公開されません。</p>
-<ul class="simple">
-<li><p><strong>外部のWebサーバー障害の影響を受けない</strong> — 外部のWebサーバーのダウンでアドインが読み込めず、メールを送信できなくなる、というリスクがありません</p></li>
-<li><p><strong>ネットワーク設定の変更が不要</strong> — 外部へのアクセスが発生しないため、プロキシや通信許可の設定を見直す必要がありません</p></li>
-</ul>
-<p>社内ポリシーで外部ドメインへの通信を許可できない環境、可用性要件が高い環境でもご導入いただけます。</p>
-<section id="feature-vs-gateway">
-<span id="id3"></span><h3>ゲートウェイ型製品との違い<a class="headerlink" href="#feature-vs-gateway" title="Link to this heading">#</a></h3>
-<p>多くの誤送信防止製品は、メールを外部の専用サーバー経由で送信する方式です。FlexConfirmMailはOutlookのアドインとして送信前にチェックするため、メールの送信経路を変える必要がなく、誤送信対策のためのサーバーをメールが経由することもありません。</p>
-<div class="pst-scrollable-table-container"><table class="table">
-<colgroup>
-<col style="width: 22.0%" />
-<col style="width: 39.0%" />
-<col style="width: 39.0%" />
-</colgroup>
-<thead>
-<tr class="row-odd"><th class="head"><p>項目</p></th>
-<th class="head"><p>ゲートウェイ型（他社製品の典型）</p></th>
-<th class="head"><p>FlexConfirmMail for Outlook</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p><strong>メールの経路</strong></p></td>
-<td><p>送信メールがベンダーのサーバーを通過する</p></td>
-<td><p><strong>現在の経路のまま。誤送信対策のためのサーバーを経由しない。</strong></p></td>
-</tr>
-<tr class="row-odd"><td><p><strong>送信ルートの設定変更</strong></p></td>
-<td><p>必要（SMTPリレーの追加など）</p></td>
-<td><p>不要</p></td>
-</tr>
-<tr class="row-even"><td><p><strong>DNSレコードの変更</strong></p></td>
-<td><p>SPFレコードへの追加が必須</p></td>
-<td><p>不要</p></td>
-</tr>
-<tr class="row-odd"><td><p><strong>ファイアウォールの開放</strong></p></td>
-<td><p>専用ポートへの outbound を許可する必要がある製品がある</p></td>
-<td><p>不要（既存の送信設定のまま）</p></td>
-</tr>
-<tr class="row-even"><td><p><strong>サービス停止時の影響</strong></p></td>
-<td><p>ベンダー側障害でメールが送れなくなる可能性がある</p></td>
-<td><p>アドイン自体はクライアント側で動作</p></td>
-</tr>
-<tr class="row-odd"><td><p><strong>上長承認・脱PPAP</strong></p></td>
-<td><p>対応製品がある</p></td>
-<td><p><strong>非対応</strong></p></td>
-</tr>
-<tr class="row-even"><td><p><strong>対応メーラー</strong></p></td>
-<td><p>Outlook以外（Gmail、Thunderbird、Apple Mail等）に対応する製品がある</p></td>
-<td><p>Outlook（新しいOutlook／クラシック2024以降／Outlook on the web）と Thunderbird</p></td>
-</tr>
-</tbody>
-</table>
-</div>
-</section>
-</section>
-<section id="id4">
-<h2>動作環境<a class="headerlink" href="#id4" title="Link to this heading">#</a></h2>
+<section id="id3">
+<h2>動作環境<a class="headerlink" href="#id3" title="Link to this heading">#</a></h2>
 <div class="pst-scrollable-table-container"><table class="table">
 <colgroup>
 <col style="width: 33.3%" />
@@ -543,10 +503,24 @@ FlexConfirmMail for Outlookは、アドインを配信するWebサーバーも�
 </tbody>
 </table>
 </div>
-<p>Mozilla Thunderbird向けの誤送信防止アドオンFlexConfirmMailは、Thunderbird Add-onサイトからダウンロードして利用可能です。</p>
+</section>
+<section id="versions">
+<span id="id4"></span><h2>FlexConfirmMail の種類について<a class="headerlink" href="#versions" title="Link to this heading">#</a></h2>
+<p>このページの説明は <strong>新しいOutlook</strong> と <strong>Outlook on the web</strong> 、 <strong>クラシックOutlook（バージョン2024以降）</strong> 対応のFlexConfirmMail for Outlookの内容です。
+FlexConfirmMailは、メールクライアントごとに異なる種類をご用意しています。いずれも送信前に確認ダイアログを表示し、チェックするという基本の考え方は共通です。
+利用環境に合った種類をご提案しますので、お気軽にお問合せ下さい。</p>
+<section id="flexconfirmmail-for-outlook-vsto">
+<span id="version-outlook"></span><h3>FlexConfirmMail for Outlook (VSTO版）<a class="headerlink" href="#flexconfirmmail-for-outlook-vsto" title="Link to this heading">#</a></h3>
+<p>Windows上のクラシックOutlookでのみ動作するVSTO版（COMアドイン版）のアドインです。
+利用できる機能は一部異なりますが、メールサーバーの制限はなく、Microsoft 365、Exchange Online以外でのメールサーバーでもご利用いただけます。</p>
+</section>
+<section id="flexconfirmmail-for-thunderbird">
+<span id="version-thunderbird"></span><h3>FlexConfirmMail for Thunderbird<a class="headerlink" href="#flexconfirmmail-for-thunderbird" title="Link to this heading">#</a></h3>
+<p>Thunderbird向けの版で、<strong>2014年の提供開始以来の一番古い版であると同時に、最も実績のある版です。</strong> <strong>無償でダウンロードしてそのまま利用できます。</strong> 現在も継続的に更新されています。
+配布は Thunderbird Add-on サイトから行っています。用途に合わせて2種類から選べます。</p>
 <ul class="simple">
-<li><p>企業利用向け安定板　FlexConfirmMail Stable: <a class="reference external" href="https://services.addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail-stable/">https://services.addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail-stable/</a></p></li>
-<li><p>一般向け最新版　FlexConfirmMail: <a class="reference external" href="https://addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail/">https://addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail/</a></p></li>
+<li><p><strong>企業利用向け安定板</strong>　FlexConfirmMail Stable: <a class="reference external" href="https://services.addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail-stable/">https://services.addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail-stable/</a></p></li>
+<li><p><strong>一般向け最新版</strong>　FlexConfirmMail: <a class="reference external" href="https://addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail/">https://addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail/</a></p></li>
 </ul>
 <hr class="fcm-divider"><p>実際の動作は、最長3ヶ月の評価版でご自身のOutlookでお試しいただけます。</p>
 <div class="fcm-cta">
@@ -566,6 +540,7 @@ FlexConfirmMail for Outlookは、アドインを配信するWebサーバーも�
     </div>
   </div>
 </div></section>
+</section>
 </section>
 
 
@@ -592,11 +567,12 @@ FlexConfirmMail for Outlookは、アドインを配信するWebサーバーも�
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">機能紹介</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#office">一般的なOfficeアドインと違う点</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#feature-vs-gateway">ゲートウェイ型製品との違い</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">動作環境</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#versions">FlexConfirmMail の種類について</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flexconfirmmail-for-outlook-vsto">FlexConfirmMail for Outlook (VSTO版）</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flexconfirmmail-for-thunderbird">FlexConfirmMail for Thunderbird</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">動作環境</a></li>
 </ul>
   </nav></div>
 
