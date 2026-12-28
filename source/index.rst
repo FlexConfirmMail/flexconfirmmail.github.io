@@ -9,7 +9,7 @@ FlexConfirmMail for Outlook
 .. include:: _includes/cta.rst
 
 このページは、Outlook向けの情報です。
-2014年から提供されているThunderbird向けの情報は `FlexConfirmMail :: Thunderbird向けアドオン <https://addons.thunderbird.net/ja/thunderbird/addon/flex-confirm-mail/>`_ を参照してください。
+Thunderbird版等ほかのバージョンについての情報は　:doc:`feature`　をご覧ください。
 
 .. image:: _static/top.png
 
