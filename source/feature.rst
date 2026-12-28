@@ -30,6 +30,9 @@ FlexConfirmMail for Outlookは、メール送信時に起動します。確認�
      - To、Ccが一定数以上の場合に、BCCへの変換を促すことができます。宛先の数の閾値は設定可能です。
      - .. figure:: _static/bcc-check.png
           :width: 95%
+   * - BCC変換
+     - To、Ccに一定数の宛先が存在する場合に、BCCへ変換することが可能です。To、Ccに一定数のドメインが含まれる場合の警告表示も可能です。
+     -
    * - 添付ファイルチェック
      - 送信前の添付ファイルについて、特定の拡張子や文字列を含むファイルに対しての警告表示が可能です。
      - .. figure:: _static/attachment-check.png
