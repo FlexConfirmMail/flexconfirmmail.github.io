@@ -9,7 +9,7 @@ FlexConfirmMail for Outlook
 .. include:: _includes/cta.rst
 
 このページは、Outlook向けの情報です。
-Windows上の従来版Outlook（VSTO / COMアドイン対応版）でのご利用をご希望の方はお気軽にお問合せ下さい。
+Thunderbird版等ほかのバージョンについての情報は　:doc:`feature`　をご覧ください。
 
 .. image:: _static/top.png
 
