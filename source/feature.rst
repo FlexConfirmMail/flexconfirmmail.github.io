@@ -85,7 +85,7 @@ FlexConfirmMailは、メールクライアントごとに異なる種類をご�
 
 FlexConfirmMail for Outlook (VSTO版）
 --------------------------------------
-Windows上のクラシックOutlookでのみ動作するVSTO版（COMアドイン版）のアドインもご用意がございます。
+Windows上のクラシックOutlookでのみ動作するVSTO版（COMアドイン版）のアドインです。
 利用できる機能は一部異なりますが、メールサーバーの制限はなく、Microsoft 365、Exchange Online以外でのメールサーバーでもご利用いただけます。
 
 .. _version-thunderbird:
